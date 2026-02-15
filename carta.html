@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carta Para Usted</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #ffd1dc, #ffe4e1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* CORAZONES SUAVES */
+.corazon {
+  position: fixed;
+  font-size: 18px;
+  opacity: 0.5;
+  animation: subir 8s linear infinite;
+}
+
+@keyframes subir {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-10vh); }
+}
+
+/* CARTA */
+.carta {
+  background: #fffafc;
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  animation: flotar 5s ease-in-out infinite;
+}
+
+@keyframes flotar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+h1 {
+  color: #d63384;
+}
+
+p {
+  color: #444;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.firma {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #d63384;
+}
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+<h1>Para Usted Pastora Shakira 💖</h1>
+
+<p>
+Hoy quiero tomar un momento para decirte algo sencillo pero sincero.  
+Eres una persona especial,
+gracias por estar Pastora para nosotros a pesar de que usted tenga muchos problemas o dificultades,.  
+gracias por siempre llevarnos a la luz de la palabra, gracias a Dios por ponerla como mi Pastora. 
+Nunca olvide lo valiosa que es ni lo mucho que puede lograr con la ayuda de mi Dios.  
+Ojalá siempre encuentres motivos para sonreír y personas que te valoren tal como eres.
+Dios le bendiga hoy, mañana y siempre.
+</p>
+
+<p>
+Esta pequeña carta es solo un recordatorio de cariño,  
+de esos que no necesitan fecha ni motivo,  
+solo el deseo de alegrarte un instante del día.
+</p>
+
+<div class="firma">
+Con mucho aprecio ✨
+</div>
+
+</div>
+
+<script>
+/* CORAZONES */
+for (let i = 0; i < 20; i++) {
+  let c = document.createElement("div");
+  c.className = "corazon";
+  c.innerHTML = "💗";
+  c.style.left = Math.random() * 100 + "vw";
+  c.style.animationDuration = (6 + Math.random()*4) + "s";
+  document.body.appendChild(c);
+}
+</script>
+
+</body>
+</html>
